@@ -10,3 +10,7 @@ Pypi account is info@n.io
 If you haven't done this before, then you'll first need to create a .pypirc config file. That is explained here:
 http://peterdowns.com/posts/first-time-with-pypi.html
 
+Some other useful references:
+https://hynek.me/articles/sharing-your-labor-of-love-pypi-quick-and-dirty/
+https://pypi.python.org/pypi/nio-cli
+https://testpypi.python.org/pypi/nio-cli
