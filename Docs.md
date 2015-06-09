@@ -1,4 +1,5 @@
-* nio new project_name      create a new project directory
+* nio new project_name
+  * create a new project directory
   * positional arguments:
     * project_name          directory name of new project
   * optional arguments:
